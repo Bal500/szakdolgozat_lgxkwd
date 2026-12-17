@@ -1,0 +1,16 @@
+﻿"Halozat","Strategia","Atlag_bevetel_Ft","Min_bevetel_Ft","Max_bevetel_Ft","Max_Min_ollo_Ft","Bevetel_CV_pct","Atlag_fuvar_db","Fuvar_CV_pct"
+"Erdos_Renyi","Környezetbarát",189847,99760,319830,220070,26.6,8.31,26.9
+"Erdos_Renyi","Mohó",189847,85850,326000,240150,29.6,8.31,30.3
+"Erdos_Renyi","Pihenő-Elkerülő",189847,71400,338740,267340,33.2,8.31,33.6
+"Erdos_Renyi","Pénz-Kiegyenlítő",189847,107130,287880,180750,22.6,8.31,24.1
+"Erdos_Renyi","Teher-Kiegyenlítő",189847,102430,302090,199660,24.3,8.31,22.8
+"Manhattan","Környezetbarát",148906,54610,259560,204950,27.1,8.31,28
+"Manhattan","Mohó",148906,38370,282880,244510,38.1,8.31,38.6
+"Manhattan","Pihenő-Elkerülő",148906,29610,299290,269680,44.5,8.31,44.4
+"Manhattan","Pénz-Kiegyenlítő",148906,97860,199490,101630,16,8.31,20.1
+"Manhattan","Teher-Kiegyenlítő",148906,85230,221890,136660,20.5,8.31,15.6
+"Szeged","Környezetbarát",140800,45570,258170,212600,29.7,8.31,30.3
+"Szeged","Mohó",140800,34160,272980,238820,38.6,8.31,40.2
+"Szeged","Pihenő-Elkerülő",140800,28960,288310,259350,44.7,8.31,43.9
+"Szeged","Pénz-Kiegyenlítő",140800,90510,198910,108400,17.8,8.31,22.4
+"Szeged","Teher-Kiegyenlítő",140800,75330,221370,146040,22.8,8.31,16

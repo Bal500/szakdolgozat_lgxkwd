@@ -1,0 +1,16 @@
+﻿"Halozat","Strategia","Atlag_SLA_pct","Szoras_SLA","Min_SLA_pct","Max_SLA_pct","Atlag_Sikeres","Atlag_Bukott"
+"Erdos_Renyi","Környezetbarát",75.1,7.8,49.5,87.9,374.6,124.2
+"Erdos_Renyi","Mohó",82.7,9.1,53,97.4,412.5,86.4
+"Erdos_Renyi","Pihenő-Elkerülő",71.3,7.7,50.4,86.2,355.5,143.3
+"Erdos_Renyi","Pénz-Kiegyenlítő",56.4,6.2,39.6,69.2,281.6,217.3
+"Erdos_Renyi","Teher-Kiegyenlítő",57,6.5,40.4,72.7,284.1,214.7
+"Manhattan","Környezetbarát",87.5,2.7,81.2,93.4,436.4,62.1
+"Manhattan","Mohó",96,2.3,89.2,99.6,478.7,19.9
+"Manhattan","Pihenő-Elkerülő",89.5,3.4,81.4,94.8,446.4,52.1
+"Manhattan","Pénz-Kiegyenlítő",78.7,4.1,68.9,87.4,392.6,106
+"Manhattan","Teher-Kiegyenlítő",79.2,3.8,70.3,89.2,395,103.6
+"Szeged","Környezetbarát",90.5,2.8,83,96.2,450.9,47.6
+"Szeged","Mohó",95.1,2.4,88.2,99,474.1,24.3
+"Szeged","Pihenő-Elkerülő",90.4,3.4,81,96.6,450.8,47.6
+"Szeged","Pénz-Kiegyenlítő",82.1,3.7,72.6,90.5,409.3,89.2
+"Szeged","Teher-Kiegyenlítő",83,3.8,72.6,91,413.5,84.9
